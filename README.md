@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Natchanon 👋
 
-<!--
-**Cocanvt/Cocanvt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Most businesses don't need more tools. They need better workflows.
 
-Here are some ideas to get you started:
+I design AI workflows that help businesses turn messy operations into systems that run.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## How I work
+
+​```mermaid
+flowchart LR
+  A[Understand the problem] --> B[Map the workflow]
+  B --> C[Design with AI]
+  C --> D[Deploy and improve]
+​```
+
+## Experience
+
+- **Forward Deploy Engineer (part-time)**, CS Development and Service
+- **Project Manager Intern**, Vizdata Bangkok
+- **Computer Science student**, Burapha University
+
+## Awards
+
+- 🏆 Winner, Startup BACE Program 2025
+- 🥈 2nd place, AIDA Hackathon: Hack the Epidemic with Data 2026
+
+## Tech stack
+
+`Next.js` `Nest.js` `Vue` `Node.js` `Java` `MongoDB` `SQLite` `Docker`
+
+## Contact
+
+📫 nchanon.sk@gmail.com
