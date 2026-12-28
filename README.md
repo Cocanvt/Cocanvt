@@ -2,8 +2,6 @@
 
 I'm a computer science student at Burapha University and a part-time Forward Deployed Engineer at CS Development and Service. I map how a business works today, decide where AI adds value, and build the tools around it.
 
-**Looking for:** a 10-week AI Solution Engineer internship, summer 2027.
-
 ## Work
 
 **CS Development and Service**, Forward Deployed Engineer, part-time (July 2026 to now)
